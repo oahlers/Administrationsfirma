@@ -1,0 +1,34 @@
+{
+  "name": "administrationsfirma",
+  "version": "1.0.0",
+  "description": "Ejendomsadministration – lokal desktop-app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-mac": "electron-builder --mac --universal"
+  },
+  "build": {
+    "appId": "dk.administrationsfirma.app",
+    "productName": "Administrationsfirma",
+    "mac": {
+      "category": "public.app-category.business",
+      "icon": "assets/icon.icns",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["universal"]
+        }
+      ]
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "assets/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.0.0"
+  }
+}

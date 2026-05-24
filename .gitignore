@@ -1,0 +1,23 @@
+# Afhængigheder
+node_modules/
+
+# Build-output
+dist/
+out/
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Lokale konfigurationsfiler (indeholder følsomme nøgler)
+supabase-config.json
+auth.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
